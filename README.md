@@ -79,6 +79,8 @@ Run the tests with:
 
 ## Related projects
 
+- [analisecredito](https://github.com/tmansonetto/analisecredito): credit-analysis microservice
+  that publishes the analysis result consumed from `proposta-concluida.ms-notificacao`.
 - [proposta-app](https://github.com/tmansonetto/proposta-app): proposal API that produces the
   events consumed here.
 
